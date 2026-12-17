@@ -19,6 +19,7 @@
   },
   "name":"Restaurant Game",
   "resources":[
+    {"id":{"name":"Spec","path":"notes/Spec/Spec.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
   ],
   "resourceType":"GMProject",
