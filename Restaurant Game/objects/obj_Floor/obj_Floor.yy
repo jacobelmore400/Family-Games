@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"obj_Back_Wall",
+  "%Name":"obj_Floor",
   "eventList":[],
   "managed":true,
-  "name":"obj_Back_Wall",
+  "name":"obj_Floor",
   "overriddenProperties":[],
   "parent":{
     "name":"Background",
