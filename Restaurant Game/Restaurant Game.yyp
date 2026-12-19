@@ -26,6 +26,7 @@
     {"id":{"name":"Spec","path":"notes/Spec/Spec.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"spr_Tilemap","path":"sprites/spr_Tilemap/spr_Tilemap.yy",},},
+    {"id":{"name":"tlm_Tilemap","path":"tilesets/tlm_Tilemap/tlm_Tilemap.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
