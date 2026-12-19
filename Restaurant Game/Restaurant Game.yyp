@@ -12,6 +12,7 @@
   "Folders":[
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Tilemaps","folderPath":"folders/Sprites/Tilemaps.yy","name":"Tilemaps","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[],
@@ -24,6 +25,7 @@
   "resources":[
     {"id":{"name":"Spec","path":"notes/Spec/Spec.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spr_Tilemap","path":"sprites/spr_Tilemap/spr_Tilemap.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
