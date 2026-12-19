@@ -1,10 +1,11 @@
 
-if level == 10     experience = 0
+
+if level == 10     experience = 100
 
 
 image_index = level - 1
 
-if experience >= 100 {
+if experience >= 100 and level < 10 {
     experience -= 100
     level ++
 }
