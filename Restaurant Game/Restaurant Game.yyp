@@ -24,6 +24,7 @@
   "resources":[
     {"id":{"name":"Spec","path":"notes/Spec/Spec.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spr_Happy","path":"sprites/spr_Happy/spr_Happy.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
