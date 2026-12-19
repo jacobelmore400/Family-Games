@@ -1,10 +1,7 @@
-if keyboard_check(ord("Q")) == 1 and experience < 100     experience ++
-    
-if keyboard_check(ord("E")) == 1 and experience > 0    experience --
-    
+
 if level == 10     experience = 0
 
-//Actually Keep this stuff
+
 image_index = level - 1
 
 if experience >= 100 {
@@ -12,5 +9,11 @@ if experience >= 100 {
     level ++
 }
 
+if keyboard_check(vk_f11) == 1 and busy = false{         
+    window_set_fullscreen(!window_get_fullscreen())
+    busy = true
+}
 
+
+if keyboard_check(vk_f11) == 0     busy = false
 
