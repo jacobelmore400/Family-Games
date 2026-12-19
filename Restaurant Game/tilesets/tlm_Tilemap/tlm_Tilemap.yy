@@ -12,8 +12,8 @@
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
-    "name":"Restaurant Game",
-    "path":"Restaurant Game.yyp",
+    "name":"Tilemaps",
+    "path":"folders/Tilemaps.yy",
   },
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
