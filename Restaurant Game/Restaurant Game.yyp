@@ -12,6 +12,7 @@
   "Folders":[
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Players","folderPath":"folders/Sprites/Players.yy","name":"Players","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Tilemaps","folderPath":"folders/Sprites/Tilemaps.yy","name":"Tilemaps","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[],
@@ -25,6 +26,9 @@
   "resources":[
     {"id":{"name":"Spec","path":"notes/Spec/Spec.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spr_eden","path":"sprites/spr_eden/spr_eden.yy",},},
+    {"id":{"name":"spr_jake","path":"sprites/spr_jake/spr_jake.yy",},},
+    {"id":{"name":"SPR_Madi","path":"sprites/SPR_Madi/SPR_Madi.yy",},},
     {"id":{"name":"spr_Tilemap","path":"sprites/spr_Tilemap/spr_Tilemap.yy",},},
     {"id":{"name":"tlm_Tilemap","path":"tilesets/tlm_Tilemap/tlm_Tilemap.yy",},},
   ],
