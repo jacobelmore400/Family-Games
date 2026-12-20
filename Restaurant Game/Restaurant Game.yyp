@@ -30,9 +30,11 @@
   "name":"Restaurant Game",
   "resources":[
     {"id":{"name":"Spec","path":"notes/Spec/Spec.yy",},},
+    {"id":{"name":"obj_Coin","path":"objects/obj_Coin/obj_Coin.yy",},},
     {"id":{"name":"obj_Exp_Text","path":"objects/obj_Exp_Text/obj_Exp_Text.yy",},},
     {"id":{"name":"obj_Floor","path":"objects/obj_Floor/obj_Floor.yy",},},
     {"id":{"name":"Lounge","path":"rooms/Lounge/Lounge.yy",},},
+    {"id":{"name":"spr_Coin","path":"sprites/spr_Coin/spr_Coin.yy",},},
     {"id":{"name":"spr_Exp_Text","path":"sprites/spr_Exp_Text/spr_Exp_Text.yy",},},
     {"id":{"name":"spr_Floor","path":"sprites/spr_Floor/spr_Floor.yy",},},
     {"id":{"name":"spr_Happy","path":"sprites/spr_Happy/spr_Happy.yy",},},
