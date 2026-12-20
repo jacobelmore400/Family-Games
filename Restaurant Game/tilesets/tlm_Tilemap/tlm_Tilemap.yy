@@ -8,16 +8,19 @@
     "TileSerialiseData":[],
   },
   "name":"tlm_Tilemap",
-  "out_columns":0,
+  "out_columns":4,
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
-    "name":"Restaurant Game",
-    "path":"Restaurant Game.yyp",
+    "name":"Tilemaps",
+    "path":"folders/Tilemaps.yy",
   },
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_Tilemap",
+    "path":"sprites/spr_Tilemap/spr_Tilemap.yy",
+  },
   "spriteNoExport":false,
   "textureGroupId":{
     "name":"Default",
@@ -31,5 +34,5 @@
   "tileWidth":16,
   "tilexoff":0,
   "tileyoff":0,
-  "tile_count":0,
+  "tile_count":16,
 }
