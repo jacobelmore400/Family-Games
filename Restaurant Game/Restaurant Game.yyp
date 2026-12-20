@@ -11,9 +11,18 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Background","folderPath":"folders/Objects/Background.yy","name":"Background","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"UI","folderPath":"folders/Objects/UI.yy","name":"UI","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+<<<<<<< HEAD
     {"$GMFolder":"","%Name":"Players","folderPath":"folders/Sprites/Players.yy","name":"Players","resourceType":"GMFolder","resourceVersion":"2.0",},
+=======
+    {"$GMFolder":"","%Name":"Cats","folderPath":"folders/Sprites/Cats.yy","name":"Cats","resourceType":"GMFolder","resourceVersion":"2.0",},
+>>>>>>> 093075b1607b77fff0fe2e3111992dff77ff64a5
     {"$GMFolder":"","%Name":"Tilemaps","folderPath":"folders/Sprites/Tilemaps.yy","name":"Tilemaps","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"UI","folderPath":"folders/Sprites/UI.yy","name":"UI","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Tilemaps","folderPath":"folders/Tilemaps.yy","name":"Tilemaps","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[],
@@ -25,17 +34,28 @@
   "name":"Restaurant Game",
   "resources":[
     {"id":{"name":"Spec","path":"notes/Spec/Spec.yy",},},
+<<<<<<< HEAD
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"spr_eden","path":"sprites/spr_eden/spr_eden.yy",},},
     {"id":{"name":"spr_jake","path":"sprites/spr_jake/spr_jake.yy",},},
     {"id":{"name":"SPR_Madi","path":"sprites/SPR_Madi/SPR_Madi.yy",},},
+=======
+    {"id":{"name":"obj_Coin","path":"objects/obj_Coin/obj_Coin.yy",},},
+    {"id":{"name":"obj_Exp_Text","path":"objects/obj_Exp_Text/obj_Exp_Text.yy",},},
+    {"id":{"name":"obj_Floor","path":"objects/obj_Floor/obj_Floor.yy",},},
+    {"id":{"name":"Lounge","path":"rooms/Lounge/Lounge.yy",},},
+    {"id":{"name":"spr_Coin","path":"sprites/spr_Coin/spr_Coin.yy",},},
+    {"id":{"name":"spr_Exp_Text","path":"sprites/spr_Exp_Text/spr_Exp_Text.yy",},},
+    {"id":{"name":"spr_Floor","path":"sprites/spr_Floor/spr_Floor.yy",},},
+    {"id":{"name":"spr_Happy","path":"sprites/spr_Happy/spr_Happy.yy",},},
+>>>>>>> 093075b1607b77fff0fe2e3111992dff77ff64a5
     {"id":{"name":"spr_Tilemap","path":"sprites/spr_Tilemap/spr_Tilemap.yy",},},
     {"id":{"name":"tlm_Tilemap","path":"tilesets/tlm_Tilemap/tlm_Tilemap.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Lounge","path":"rooms/Lounge/Lounge.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
