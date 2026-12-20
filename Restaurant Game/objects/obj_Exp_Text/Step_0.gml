@@ -1,14 +1,13 @@
 
 
+if global.level == 10     global.experience = 100
 
-if level == 10     experience = 100
 
+image_index = global.level - 1
 
-image_index = level - 1
-
-if experience >= 100 and level < 10 {
-    experience -= 100
-    level ++
+if global.experience >= 100 and global.level < 10 {
+    global.experience -= 100
+    global.level ++
 }
 
 if keyboard_check(vk_f11) == 1 and busy = false{         
